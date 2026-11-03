@@ -10,13 +10,13 @@
   "deletedUserIds": [
     "u_tutor_1791305106234",
     "u_std_1791385736306",
+    "u_std_1791342637918",
+    "u_tutor_linh",
     "u_std_quang",
     "u_std_maianh",
     "u_std_nam",
     "u_std_thuyduong",
-    "u_std_1791342637918",
     "u_tutor",
-    "u_tutor_linh",
     "u_std_1791361091065",
     "u_std_1791361864132",
     "u_std_1791383480781",
@@ -35,10 +35,10 @@
     "u_tutor_test_1"
   ],
   "deletedAssignmentIds": [
+    "asn_004",
     "asn_001",
     "asn_002",
     "asn_003",
-    "asn_004",
     "asn_1791516254953",
     "asn_test_1791510805842",
     "asn_test_1791511030693",
@@ -52,8 +52,8 @@
     "sub_1791516331056"
   ],
   "deletedClassIds": [
-    "cls_12a1",
-    "cls_10a2"
+    "cls_10a2",
+    "cls_12a1"
   ],
   "users": [
     {
@@ -135,6 +135,50 @@
       "startDate": "2026-10-11",
       "totalSessions": 0,
       "avatarText": "D"
+    },
+    {
+      "id": "u_std_hoang",
+      "username": "std_hoang",
+      "password": "123",
+      "name": "Phạm Huy Hoàng",
+      "role": "student",
+      "roleName": "Học Sinh",
+      "gender": "Nam",
+      "grade": "Lớp 12",
+      "school": "THPT Mạc Đĩnh Chi",
+      "phone": "0966.777.888",
+      "assignedTutorId": "u_tutor",
+      "assignedTutorName": "Thầy Minh Đức",
+      "currentScore": "6.8",
+      "targetScore": "8.2",
+      "weaknesses": "Tích phân hàm ẩn",
+      "totalSessions": 0,
+      "feePerSession": 0,
+      "hasAccount": true,
+      "accountStatus": "active",
+      "avatarText": "HH"
+    },
+    {
+      "id": "u_std_baongoc",
+      "username": "std_baongoc",
+      "password": "123",
+      "name": "Lê Bảo Ngọc",
+      "role": "student",
+      "roleName": "Học Sinh",
+      "gender": "Nữ",
+      "grade": "Lớp 12",
+      "school": "THPT Chuyên Trần Đại Nghĩa",
+      "phone": "0911.222.333",
+      "assignedTutorId": "u_tutor",
+      "assignedTutorName": "Thầy Minh Đức",
+      "currentScore": "8.5",
+      "targetScore": "9.6",
+      "weaknesses": "Vận dụng cao số phức",
+      "totalSessions": 0,
+      "feePerSession": 0,
+      "hasAccount": true,
+      "accountStatus": "active",
+      "avatarText": "BN"
     }
   ],
   "assignments": [
@@ -290,6 +334,23 @@
       }
     }
   ],
-  "submissions": [],
+  "submissions": [
+    {
+      "id": "sub_003",
+      "assignmentId": "asn_002",
+      "studentId": "u_std_baongoc",
+      "studentName": "Lê Bảo Ngọc",
+      "status": "graded",
+      "submittedAt": "2026-11-03T10:07:04.614Z",
+      "score": 9.8,
+      "points": 9850,
+      "highestStreak": 6,
+      "accuracy": "6/6",
+      "speedBonus": 2650,
+      "feedback": "🥇 Quán quân Bục Vinh Quang! Trả lời đúng tuyệt đối 6/6 câu với tốc độ trung bình 2.8s/câu.",
+      "cheatCount": 0,
+      "cheatDuration": 0
+    }
+  ],
   "classes": []
 }
